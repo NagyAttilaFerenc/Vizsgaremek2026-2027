@@ -74,7 +74,7 @@ tripsync/
 ---
 
 ## 🗄️ Adatbázis terv (ERD)
-![Adatbázis ER-diagram](docs/)
+![Adatbázis ER-diagram](docs/AdatbázisEDR.jpg)
 
 ---
 

@@ -1,0 +1,10 @@
+INSERT INTO felhasznalok (felhasznalonev, email, jelszo_hash, teljes_nev) VALUES ('anna_utazo', 'anna@example.com', 'hash_123', 'Kiss Anna'), ('balaton_turak', 'turak@example.com', 'hash_456', 'Kovács Gábor');
+INSERT INTO szolgaltatok (felhasznalo_id, megjelenitett_nev, telefonszam, ellenorzott) VALUES (2, 'Balaton Túrák', '+36301234567', TRUE);
+INSERT INTO helyszinek (varos, orszag, iranyitoszam) VALUES ('Keszthely', 'Magyarország', '8360'), ('Tihany', 'Magyarország', '8237');
+INSERT INTO utitervek (tulajdonos_id, cim, leiras, kezdo_datum, veg_datum, lathatosag) VALUES (1, 'Hétvégi Balaton-kör', 'Kényelmes 3 napos útiterv', '2026-06-12', '2026-06-14', 'megosztott');
+INSERT INTO utiterv_allomasok (utiterv_id, helyszin_id, sorszam, megjegyzes, erkezes, indulas) VALUES (1, 1, 1, 'Festetics-kastély és kikötő', '2026-06-12 10:00:00', '2026-06-13 09:30:00'), (1, 2, 2, 'Apátság és belső-tó', '2026-06-13 11:00:00', '2026-06-14 16:00:00');
+INSERT INTO foglalhato_elemek (szolgaltato_id, helyszin_id, megnevezes, kategoria, egysegar, ferohely) VALUES (1, 1, 'Vitorlás napijegy', 'program', 18000.00, 6), (1, 2, 'Panzió kétágyas szoba', 'szallas', 26000.00, 2);
+INSERT INTO foglalasok (utiterv_id, statusz, vegosszeg) VALUES (1, 'megerositve', 44000.00);
+INSERT INTO foglalas_tetelek (foglalas_id, foglalhato_elem_id, mennyiseg, foglalaskori_egysegar, szolgaltatas_datuma) VALUES (1, 1, 1, 18000.00, '2026-06-12'), (1, 2, 1, 26000.00, '2026-06-13');
+INSERT INTO ertekelesek (foglalas_tetel_id, pontszam, velemeny) VALUES (1, 5, 'Szuper program volt!');
+INSERT INTO fizetesek (foglalas_id, osszeg, fizetesi_mod, statusz, fizetve) VALUES (1, 44000.00, 'kartya', 'fizetve', '2026-05-01 14:20:00');

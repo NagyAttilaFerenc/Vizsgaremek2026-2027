@@ -77,7 +77,7 @@ tripsync/
 
 *(Ha feltöltöttétek a képet a `docs/` mappába, ez a sor automatikusan megjeleníti itt)*
 
-![Adatbázis ER-diagram](docs/er-diagram.png)
+![Adatbázis ER-diagram](docs/AdatbázisEDR.png)
 
 ---
 

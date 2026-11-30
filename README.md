@@ -5,6 +5,11 @@
 
 *Egy közös, valós idejű felület a csoportos utazások megtervezéséhez és a foglalások rendszerezéséhez.*
 
+![dbclient](https://shields.io)
+![Node.js](https://shields.io)
+![React](https://shields.io)
+![Állapot](https://shields.io)
+
 [Funkciók](#-főbb-funkciók) • [Struktúra](#-projekt-struktúra) • [Ütemterv](#-fejlesztési-ütemterv) • [Csapat](#-csapat)
 
 </div>

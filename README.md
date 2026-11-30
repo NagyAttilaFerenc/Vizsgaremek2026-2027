@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✈️ TripSync – Közösségi Útitervező és Foglaláskezelő
+# Közösségi Útitervező és Foglaláskezelő
 **Vizsgaremek 2026–2027**
 
 *Egy közös, valós idejű felület a csoportos utazások megtervezéséhez és a foglalások rendszerezéséhez.*

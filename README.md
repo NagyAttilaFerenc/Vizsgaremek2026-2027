@@ -1,42 +1,99 @@
-# Vizsgaremek 2026-2027
-Készítők:
-Apró Abigél, Nagy Attila Ferenc 
+<div align="center">
 
-# 1. Projekt Áttekintése és Célkitűzése
-A projekt célja egy modern, skálázható backend API kifejlesztése, amely hatékonyan kezeli és automatizáltan elosztja a közös utazások során felmerülő kiadásokat a résztvevők között.
-A rendszer kulcsfontosságú tulajdonsága a napi szintű bontás és a valós idejű (real-time) adatszinkronizáció, aminek köszönhetően a csoport tagjai azonnal láthatják a módosításokat, az aktuális egyenlegeket és a pontos tartozásokat anélkül, hogy manuális számításokat kellene végezniük.
+# ✈️ TripSync – Közösségi Útitervező és Foglaláskezelő
+**Vizsgaremek 2026–2027**
 
-# 2. Főbb Funkciók
-Utazás és Csoportkezelés:
+*Egy közös, valós idejű felület a csoportos utazások megtervezéséhez és a foglalások rendszerezéséhez.*
 
-Felhasználók regisztrációja, bejelentkezése.
+[Funkciók](#-főbb-funkciók) • [Működés](#-valós-idejű-működés) • [Struktúra](#-projekt-struktúra) • [Ütemterv](#-fejlesztési-ütemterv) • [Csapat](#-csapat)
 
-Utazások létrehozása egyedi időtartammal és résztvevői körrel.
+</div>
 
-Napi Kiadáskezelés:
+---
 
-Kiadások rögzítése adott naphoz, kategóriához és fizető személyhez kötve.
+## 🎯 A projekt célja
 
-Egyszerű elosztási mechanizmusok: egyenlő arányú megosztás.
+Csoportos utazást szervezni gyakran káosz: a jegyek e-mailekben, a programötletek pedig végtelen chat-üzenetekben vesznek el. A **TripSync** egyetlen átlátható felületre tereli a szervezést, ahol minden résztvevő valós időben látja és szerkesztheti a közös menetrendet.
 
-Kiadások valós idejű módosítása és törlése.
+---
 
-# 3. Valós Idejű Frissítések:
+## 🚀 Főbb funkciók
 
-Ha valaki felvesz egy új tételt vagy módosít egy meglévő kiadást, a háttérrendszer azonnal értesíti az adott utazási szobában tartózkodó többi résztvevőt, frissítve a felületüket.
+* **👥 Utazási szobák és jogosultságok:** Privát utazások létrehozása dátummal, úti céllal, valamint szerkesztői és megtekintői szerepkörökkel.
+* **📅 Valós idejű napi útitervező:** Látnivalók, éttermek és programok rögzítése napokra bontva. Minden módosítás azonnal frissül a többi résztvevő képernyőjén.
+* **🎟️ Központi foglaláskezelő:** Szállások, repülő- és vonatjegyek adatainak (kód, helyszín, időpont) tárolása, amelyek automatikusan beépülnek a napi menetrendbe.
+* **⚠️ Ütközésvizsgálat:** A rendszer figyelmeztet, ha két programpont vagy foglalás időben átfedi egymást.
 
-Egyenleg-számítás és Optimalizálás:
+---
 
-A rendszer folyamatosan számolja a nettó egyenlegeket (ki mennyit fizetett és mennyit fogyasztott).
+## 🔄 Valós idejű működés
 
-Az utazás végén egy optimalizáló algoritmus kiszámolja a minimális tranzakciószámot (aki tartozik, közvetlenül annak utaljon, aki pénzt követel).
+```mermaid
+sequenceDiagram
+    actor A as 👤 Utazó A
+    participant S as ⚙️ Backend & WebSocket
+    participant DB as 🗄️ Adatbázis
+    actor B as 👤 Utazó B
 
-# 4. A célunk
-A célunk, hogy egyszerűben tudják a csoportban utazók elosztani a költségeket, mely ebben a formában felgyorsítja és leegyszerűsíti az alábbi folyamatot, melyett valós időben lehet modosítani.
+    A->>S: Új programpont hozzáadása
+    S->>DB: Mentés + ütközésvizsgálat
+    DB-->>S: Sikeres mentés
+    S-->>B: ⚡ Azonnali frissítés (WebSocket)
+```
 
-# 5. Folyamatok:
-Adatbázis: Relációs táblákban biztonságosan tárolja a felhasználókat, az utazásokat, a résztvevőket, a napokra bontott kiadásokat és a pontos megosztási arányokat.
+---
 
-Backend: REST API-kat biztosít az adatok kezeléséhez, valamint üzleti logikát futtat a kiadások elosztására és a tartozások kiszámítására.
+## 📂 Projekt struktúra
 
-Frontend: Egy átlátható felhasználói felületet biztosít, ahol napokra bontva láthatók a kiadások, rögzíthetők újak, és követhető az aktuális egyenleg.
+A repó moduláris felépítésű, amely különválasztja a kliensoldali felületet, a szerveroldali API-t, az adatbázist és a dokumentációt:
+
+```text
+tripsync/
+├── backend/                   # REST API és valós idejű kommunikáció
+│   ├── src/
+│   │   ├── controllers/       # Végpontok üzleti logikája
+│   │   ├── models/            # Adatbázis modellek
+│   │   ├── routes/            # API útvonalak (auth, trips, bookings)
+│   │   └── sockets/           # WebSocket eseménykezelők
+│   └── package.json
+├── frontend/                  # Felhasználói felület
+│   ├── src/
+│   │   ├── components/        # Újrafelhasználható UI elemek
+│   │   ├── pages/             # Oldalak (Napi nézet, Foglalások, Login)
+│   │   └── services/          # API és WebSocket kliens
+│   └── package.json
+├── database/                  # Adatbázis fájlok
+│   ├── migrations/            # Táblák létrehozása
+│   └── seeders/               # Tesztadatok
+├── docs/                      # Dokumentáció és tervek
+│   ├── er-diagram.png         # Adatbázis séma (ERD)
+│   └── api-spec.md            # Végpontok leírása
+└── README.md
+```
+
+---
+
+## 🗄️ Adatbázis terv (ERD)
+
+*(Ha feltöltöttétek a képet a `docs/` mappába, ez a sor automatikusan megjeleníti itt)*
+
+![Adatbázis ER-diagram](docs/er-diagram.png)
+
+---
+
+## 📌 Fejlesztési ütemterv (Roadmap)
+
+- [x] Projekt specifikáció és rendszerterv elkészítése
+- [x] Adatbázis séma (ER-diagram) megtervezése
+- [ ] Felhasználókezelés és jogosultsági rendszer (Auth)
+- [ ] Utazások és napi útiterv CRUD végpontok
+- [ ] Foglaláskezelő modul és időrendi illesztés
+- [ ] Valós idejű szinkronizáció (WebSocket) integrálása
+- [ ] Tesztelés és végleges dokumentáció
+
+---
+
+## 👨‍💻 Csapat
+
+* **Apró Abigél** – *Fejlesztő*
+* **Nagy Attila Ferenc** – *Fejlesztő*

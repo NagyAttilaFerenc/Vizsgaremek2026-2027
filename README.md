@@ -5,10 +5,10 @@
 
 *Egy közös, valós idejű felület a csoportos utazások megtervezéséhez és a foglalások rendszerezéséhez.*
 
-![dbclient](https://shields.io)
-![Node.js](https://shields.io)
-![React](https://shields.io)
-![Állapot](https://shields.io)
+![dbclient](https://img.shields.io/badge/dbclient-v1.0-blue?style=flat)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Állapot](https://img.shields.io/badge/%C3%81llapot-Akt%C3%ADv-brightgreen?style=flat)
 
 [Funkciók](#-főbb-funkciók) • [Struktúra](#-projekt-struktúra) • [Ütemterv](#-fejlesztési-ütemterv) • [Csapat](#-csapat)
 
@@ -105,6 +105,9 @@ tripsync/
 
 ---
 
+## Adatbázis terv (ERD)
+
+---
 ## Fejlesztési ütemterv (Roadmap)
 
 - [x] Projekt specifikáció és rendszerterv elkészítése

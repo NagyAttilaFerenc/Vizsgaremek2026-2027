@@ -288,7 +288,6 @@ Az adatmodell a rendszer 10 táblájának oszlopait, adattípusait, az elsődleg
 - [ ] Tesztelés és végleges dokumentáció
 
 ---
-
 ## Projektcsapat és feladatmegosztás
 
 * **Apró Abigél** – *Backend,Frontend,Adatbázis*

@@ -21,12 +21,13 @@
 1. [A projekt célja](#a-projekt-célja)
 2. [Főbb funkciók](#Főbb-funkciók)
 3. [Projektstruktúra](#projektstruktúra)
-4. [REST API terv](#rest-api-terv)
-5. [Adatbázistáblák](#adatbázistáblák)
-6. [Adatbázis terv (ERD)](#adatbázis-terv-(ERD))
-7. [Üzleti szabályok](#üzleti-szabályok)
-8. [Fejlesztési ütemterv (Roadmap)](#fejlesztési-ütemterv-(Roadmap))
-9. [Projektcsapat és feladatmegosztás](#projektcsapat-és-feladatmegosztás)
+4. [Funkcionális követelmények](#funkcionális-követelmények)
+5. [REST API terv](#rest-api-terv)
+6. [Adatbázistáblák](#adatbázistáblák)
+7. [Adatbázis terv (ERD)](#adatbázis-terv-(ERD))
+8. [Üzleti szabályok](#üzleti-szabályok)
+9. [Fejlesztési ütemterv (Roadmap)](#fejlesztési-ütemterv-(Roadmap))
+10. [Projektcsapat és feladatmegosztás](#projektcsapat-és-feladatmegosztás)
 
 ---
 
@@ -80,6 +81,7 @@ tripsync/
 │   └── seeders/               # Tesztadatok
 ├── docs/                      # Dokumentáció és tervek
 │   ├── er-diagram.png         # Adatbázis séma (ERD)
+│   ├── EDRfrisitett.png       # Végleges és javított Adatbázis séma (ERD)
 │   └── api-spec.md            # Végpontok leírása
 └── README.md
 ```

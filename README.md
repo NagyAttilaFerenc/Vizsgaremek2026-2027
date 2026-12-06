@@ -19,7 +19,7 @@
 ## 📑 Tartalomjegyzék
 
 1. [A projekt célja](#a-projekt-célja)
-2. [Főbb funkciók](#fobb-funkciok)
+2. [Főbb funkciók](#Főbb-funkciók)
 3. [Rendszerarchitektúra](#rendszerarchitektúra)
 4. [Adatmodell](#adatmodell)
 5. [Egyed–kapcsolat diagram](#egyedkapcsolat-diagram)

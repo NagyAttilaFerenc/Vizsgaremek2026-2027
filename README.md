@@ -1,9 +1,4 @@
-
-<summary><strong>foglalasok</strong> – útitervekhez kapcsolódó foglalások</summary>
-
-`id` (PK), `utiterv_id` (FK), `statusz`, `vegosszeg`, `foglalva`.
-
-- `statusz`: `fuggo`, `megerositve`, `torolve` vagy `teljesitve`<div align="center">
+<div align="center">
 
 # Közösségi Útitervező és Foglaláskezelő REST API
 

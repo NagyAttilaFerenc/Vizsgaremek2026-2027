@@ -1,18 +1,39 @@
 <div align="center">
 
-# Közösségi Útitervező és Foglaláskezelő
-**Vizsgaremek 2026–2027**
-
-*Egy közös, valós idejű felület a csoportos utazások megtervezéséhez és a foglalások rendszerezéséhez.*
+# Közösségi Útitervező és Foglaláskezelő REST API
 
 ![dbclient](https://img.shields.io/badge/dbclient-v1.0-blue?style=flat)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Állapot](https://img.shields.io/badge/%C3%81llapot-Akt%C3%ADv-brightgreen?style=flat)
-
-[Funkciók](#-főbb-funkciók) • [Struktúra](#-projekt-struktúra) • [Ütemterv](#-fejlesztési-ütemterv) • [Csapat](#-csapat)
-
 </div>
+
+<div align="left">
+  
+  > **Projektterv:** Egy közös, valós idejű felület a csoportos utazások megtervezéséhez és a foglalások rendszerezéséhez.
+</div>
+
+
+---
+
+## 📑 Tartalomjegyzék
+
+1. [A projekt célja](#a-projekt-célja)
+2. [Főbb funkciók](#fobb-funkciok)
+3. [Rendszerarchitektúra](#rendszerarchitektúra)
+4. [Adatmodell](#adatmodell)
+5. [Egyed–kapcsolat diagram](#egyedkapcsolat-diagram)
+6. [Adatbázistáblák](#adatbázistáblák)
+7. [REST API terv](#rest-api-terv)
+8. [React felület](#react-felület)
+9. [Projektstruktúra](#projektstruktúra)
+10. [Fejlesztési ütemterv](#fejlesztési-ütemterv)
+11. [Üzleti szabályok](#üzleti-szabályok)
+12. [Tesztelési terv](#tesztelési-terv)
+13. [Dokumentáció és források](#dokumentáció-és-források)
+14. [Projektcsapat és feladatmegosztás](#projektcsapat-és-feladatmegosztás)
+15. [Telepítés és futtatás](#telepítés-és-futtatás)
+16. [Átadási feltételek](#átadási-feltételek)
 
 ---
 
@@ -101,11 +122,9 @@ tripsync/
 ---
 
 ## Adatbázis terv (ERD)
-![Adatbázis ER-diagram](docs/AdatbázisEDR.jpg)
+![Adatbázis ER-diagram](docs/EDRfrisitett.png)
 
 ---
-
-## Adatbázis terv (ERD)
 
 ---
 ## Fejlesztési ütemterv (Roadmap)

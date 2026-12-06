@@ -156,6 +156,7 @@ tripsync/
 | `PATCH` | `/api/fizetesek/:id/statusz` | Fizetés státuszának frissítése (`fuggo`, `fizetve`, `sikertelen`, `visszateritve`) |
 
 ---
+
 ## Adatbázistáblák
 
 <details>
@@ -216,7 +217,12 @@ tripsync/
 
 </details>
 
-<details>.
+<details>
+<summary><strong>foglalasok</strong> – útitervekhez kapcsolódó foglalások</summary>
+
+`id` (PK), `utiterv_id` (FK), `statusz`, `vegosszeg`, `foglalva`.
+
+- `statusz`: `fuggo`, `megerositve`, `torolve` vagy `teljesitve`.
 - `vegosszeg`: a foglaláshoz tartozó tételek összesített értéke (`DECIMAL(10,2)`).
 
 </details>

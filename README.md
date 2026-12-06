@@ -24,7 +24,7 @@
 4. [Funkcionális követelmények](#funkcionális-követelmények)
 5. [REST API terv](#rest-api-terv)
 6. [Adatbázistáblák](#adatbázistáblák)
-7. [Adatbázis terv (ERD)](#adatbázis-terv-(ERD))
+7. [Adatbázis terv (ERD)](#Adatbázis-terv-ERD-model)
 8. [Üzleti szabályok](#üzleti-szabályok)
 9. [Fejlesztési ütemterv (Roadmap)](#fejlesztési-ütemterv-(Roadmap))
 10. [Projektcsapat és feladatmegosztás](#projektcsapat-és-feladatmegosztás)
@@ -258,8 +258,9 @@ tripsync/
 
 ---
 
-## Adatbázis terv (ERD)
-![Adatbázis ER-diagram](docs/EDRfrisitett.png)
+## Adatbázis terv ERD-model
+Az adatmodell a rendszer 10 táblájának oszlopait, adattípusait, az elsődleges (`PK`) és idegen (`FK`) kulcsokat, valamint a táblák közötti kapcsolatokat mutatja.
+![Közösségi Útitervező MySQL adatmodell](docs/EDRfrisitett.png)
 
 ---
 

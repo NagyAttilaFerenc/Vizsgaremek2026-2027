@@ -31,7 +31,7 @@
 
 ---
 
-## A projekt célja
+## 🏁 A projekt célja
 
 Csoportos utazást szervezni gyakran káosz: a jegyek e-mailekben, a programötletek pedig végtelen chat-üzenetekben vesznek el. Egyetlen átlátható felületre tereli a szervezést, ahol minden résztvevő valós időben látja és szerkesztheti a közös menetrendet.
 
@@ -48,7 +48,7 @@ Az alkalmazás tervezett felhasználói a csoportos utazásokat szervező és az
 
 ---
 
-## Főbb funkciók
+## ⚙️ Főbb funkciók
 
 * **Utazási szobák és jogosultságok:** Privát utazások létrehozása dátummal, úti céllal, valamint szerkesztői és megtekintői szerepkörökkel.
 * **Valós idejű napi útitervező:** Látnivalók, éttermek és programok rögzítése napokra bontva. Minden módosítás azonnal frissül a többi résztvevő képernyőjén.
@@ -57,7 +57,7 @@ Az alkalmazás tervezett felhasználói a csoportos utazásokat szervező és az
 
 ---
 
-## Projektstruktúra
+## 🏗️ Projektstruktúra
 
 A repó moduláris felépítésű, amely különválasztja a kliensoldali felületet, a szerveroldali API-t, az adatbázist és a dokumentációt:
 
@@ -100,7 +100,7 @@ tripsync/
 | Felhasználók | Utazó, szolgáltató és adminisztrátor szerepkörök kezelése, szolgáltatói profilok jóváhagyása |
 
 ---
-## REST API terv
+##  REST API terv
 
 ### 1. Felhasználók és szolgáltatók
 
@@ -157,7 +157,7 @@ tripsync/
 
 ---
 
-## Adatbázistáblák
+## 🪧 Adatbázistáblák
 
 <details>
 <summary><strong>felhasznalok</strong> – regisztrált felhasználók</summary>

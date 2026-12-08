@@ -1,6 +1,7 @@
 <div align="center">
 
-# Közösségi Útitervező és Foglaláskezelő REST API
+# PlanMate
+### Közösségi Útitervező és Foglaláskezelő REST API
 
 ![dbclient](https://img.shields.io/badge/dbclient-v1.0-blue?style=flat)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
@@ -33,7 +34,7 @@
 
 ## 🏁 A projekt célja
 
-Csoportos utazást szervezni gyakran káosz: a jegyek e-mailekben, a programötletek pedig végtelen chat-üzenetekben vesznek el. Egyetlen átlátható felületre tereli a szervezést, ahol minden résztvevő valós időben látja és szerkesztheti a közös menetrendet.
+Csoportos utazást szervezni gyakran káosz: a jegyek e-mailekben, a programötletek pedig végtelen chat-üzenetekben vesznek el. A PlanMate egyetlen átlátható felületre tereli a szervezést, ahol minden résztvevő valós időben látja és szerkesztheti a közös menetrendet.
 
 ---
 
